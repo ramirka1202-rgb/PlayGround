@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#1b2923">
+<title>Хозяйство Салиено</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"><div id="world"></div>
+<header class="topbar"><div class="brand"><span class="brand-mark">S</span><div><b>САЛИЕНО</b><small>ЛАТВИЯ · 1998</small></div></div><div class="location"><span class="live-dot"></span><span id="place">ХОЗЯЙСТВО</span></div><div class="clock"><span id="weather">☀ ЯСНО</span><b id="clock">07:00</b><small id="date">ПН · 12 ИЮН</small></div><div class="wallet"><span>€</span><b id="money">1 250</b></div><button class="icon-button" id="menuBtn" aria-label="Меню">☰</button></header>
+<div class="crosshair" id="crosshair"><i></i><i></i></div><div class="center-message" id="message"></div>
+<section class="mission-card"><div class="mission-kicker"><span class="live-dot"></span> ТЕКУЩАЯ ЗАДАЧА</div><b id="missionTitle">Осмотрите хозяйство</b><p id="missionText">Подойдите к МТЗ-52 и изучите технику.</p><div class="mission-progress"><i id="progress"></i></div></section>
+<div class="bottom-left"><div class="status-card"><span class="status-icon">⛽</span><div><small>ДИЗЕЛЬ</small><b id="fuel">78%</b></div><div class="fuel-meter"><i id="fuelbar"></i></div></div><div class="status-card"><span class="status-icon">▤</span><div><small>ИНВЕНТАРЬ</small><b id="invCount">2 / 12</b></div><button id="inventoryBtn" class="mini-btn">I</button></div></div>
+<div class="vehicle-hud" id="vehicleHud"><small>МТЗ-52 · ДИЗЕЛЬ</small><div><b id="speed">0</b><span>км/ч</span><em id="gear">N</em></div><div class="rev"><i id="revbar"></i></div></div>
+<div class="interaction" id="interaction"><span class="keycap" id="keycap">E</span><span id="hint">Осмотреть</span></div>
+<div class="hotbar"><div class="slot selected"><span class="slot-num">1</span><span class="tool-icon">✋</span><small>РУКИ</small></div><div class="slot" id="sawSlot"><span class="slot-num">2</span><span class="tool-icon">⛓</span><small>ПИЛА</small></div><div class="slot"><span class="slot-num">3</span><span class="tool-icon">◈</span><small>КАНИСТРА</small></div></div>
+<div class="mobile-controls" id="mobileControls"><div class="joystick" id="joystick"><div class="joy-knob"></div></div><div class="touch-actions"><button id="touchUse">ДЕЙСТВИЕ</button><button id="touchRun">БЕГ</button></div></div>
+<div class="toast" id="toast"></div><div class="interaction-label" id="worldLabel"></div>
+<div class="modal-backdrop hidden" id="modal"><div class="modal"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+<div class="map-card"><span>КАРТА · САЛИЕНСКИЙ КРАЙ</span><div class="map"><i class="map-road road-a"></i><i class="map-road road-b"></i><i class="map-dot farm-dot"></i><i class="map-dot village-dot"></i><i class="map-dot forest-dot"></i><small>ХОЗЯЙСТВО</small><small>ДЕРЕВНЯ</small><small>ЛЕС</small></div></div>
+</div>
+<script type="module" src="game.js"></script>
+</body></html>
